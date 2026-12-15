@@ -1,2 +1,2 @@
 # Gambar-Teknik
-Gambar Tteknik pada pekerjaan konstruksi
+Gambar Teknik pada pekerjaan konstruksi
